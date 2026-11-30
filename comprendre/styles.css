@@ -26,7 +26,7 @@ canvas {
   z-index: 500;
   box-shadow: 0 18px 60px rgba(0, 0, 0, 0.88), 0 0 44px rgba(200, 110, 20, 0.18);
   min-width: 300px;
-  top: 70px;
+  top: 70px;  /* sous la barre de nav du site */
   max-height: calc(100vh - 90px);
   display: none;
   flex-direction: column;
@@ -48,13 +48,19 @@ canvas {
   width: 360px;
 }
 
+.bbl.xs {
+  /* 30 % narrower than sm — used for Risques existentiels so the bubble
+     does not overlap the "Optimiseur" node label when zoomed in. */
+  width: 252px;
+}
+
 .bh {
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 12px 18px 12px 22px;
   background: #0d0d0d;
-  border-bottom: 1px solid rgba(247, 147, 29, 0.20);
+  border-bottom: 1px solid rgba(247, 147, 29, 0.45);
   cursor: grab;
   border-radius: 14px 14px 0 0;
   flex-shrink: 0;

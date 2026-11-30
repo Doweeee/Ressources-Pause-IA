@@ -13,7 +13,7 @@
     rel="stylesheet"
   />
 
-  <!-- Feuilles de style séparées -->
+  <!-- Feuilles de style : base (variables + reset) puis carte -->
   <link rel="stylesheet" href="assets/css/base.css" />
   <link rel="stylesheet" href="assets/css/map.css" />
 
@@ -28,11 +28,11 @@
       var MAP_W = 2048, MAP_H = 1152;
       var vw = window.innerWidth;
       var vh = window.innerHeight;
-      var margin = 0.92;
+      var margin = 0.92;  /* 0.92 = petite marge de respiration ; passe à 1 pour coller aux bords */
       var scale = Math.min((vw / MAP_W) * margin, (vh / MAP_H) * margin);
       var x = (vw - MAP_W * scale) / 2;
       var y = (vh - MAP_H * scale) / 2 + 30;  /* +30px pour libérer l'espace de la nav */
-      // On expose ces valeurs pour map.js (qui les utilisera pour Panzoom)
+      // On expose ces valeurs pour map.js (qui les utilisera pour le pan/zoom)
       window.__mapInitialFit = { scale: scale, x: x, y: y };
       // Et on injecte la transform en CSS pour qu'elle s'applique au rendu initial
       var s = document.createElement('style');
@@ -64,7 +64,7 @@
   <!-- ============================================================
        CARTE INTERACTIVE
        - .map-viewport : zone visible plein écran
-       - .map-stage : conteneur que Panzoom manipule (image + SVG ensemble)
+       - .map-stage : conteneur que le pan/zoom manipule (image + SVG ensemble)
        - <img> : la carte de fond
        - <svg> : les polygones de zones, superposés à l'image
        ============================================================ -->
@@ -88,9 +88,6 @@
         <!-- ============================================================
              LES 8 ZONES THÉMATIQUES
              Coordonnées en pixels-image (repère 2048×1152).
-             Tracées en suivant les contours visuels de la carte :
-             côtes, lignes de crête, lisière de forêt, rivières.
-             À ajuster zone par zone si besoin.
              ============================================================ -->
 
          <!-- Forêt des blogs -->
@@ -141,37 +138,38 @@
           fill="transparent"
           stroke="none"
           points="
-            1052,444
-            974,429
-            906,424
-            853,435
-            814,407
-            786,359
-            737,339
-            669,319
-            641,284
-            606,265
-            582,243
-            552,204
-            542,176
-            558,146
-            605,116
-            673,99
-            733,91
-            781,72
-            821,56
-            850,62
-            890,78
-            950,112
-            1002,147
-            1089,206
-            1125,256
-            1140,304
-            1162,376
-            1148,421
-            1114,439
-            1080,449
-            1052,444
+            1079,455
+            1033,463
+            999,454
+            940,452
+            887,460
+            831,439
+            800,422
+            787,383
+            755,370
+            685,355
+            635,322
+            603,285
+            571,260
+            536,217
+            554,164
+            622,107
+            683,92
+            778,72
+            828,58
+            911,75
+            1025,103
+            1093,114
+            1182,118
+            1278,144
+            1293,198
+            1263,256
+            1206,281
+            1160,320
+            1157,383
+            1132,423
+            1104,442
+            1078,453
           "
         />
 
@@ -182,26 +180,31 @@
           fill="transparent"
           stroke="none"
           points="
-            833,461
-            797,519
-            781,577
-            782,623
-            812,663
-            844,682
-            889,700
-            941,727
-            984,750
-            1042,760
-            1086,740
-            1134,696
-            1133,640
-            1105,600
-            1065,567
-            1037,527
-            1018,463
-            929,444
-            869,463
-            834,460
+            801,475
+            772,517
+            756,571
+            763,617
+            817,674
+            911,719
+            969,761
+            1038,782
+            1080,756
+            1102,734
+            1140,708
+            1178,670
+            1181,638
+            1185,592
+            1204,555
+            1207,501
+            1201,443
+            1175,417
+            1131,408
+            1053,422
+            1005,427
+            939,429
+            868,444
+            819,460
+            799,472
           "
         />
 
@@ -265,30 +268,35 @@
           fill="transparent"
           stroke="none"
           points="
-            1137,441
-            1088,466
-            1066,485
-            1058,531
-            1086,567
-            1130,598
-            1168,638
-            1244,650
-            1314,633
-            1406,610
-            1488,583
-            1558,554
-            1581,509
-            1569,465
-            1526,426
-            1496,387
-            1449,369
-            1384,366
-            1329,349
-            1254,345
-            1224,361
-            1182,397
-            1166,421
-            1137,442
+            1175,453
+            1179,510
+            1167,585
+            1165,620
+            1207,645
+            1306,647
+            1371,629
+            1458,619
+            1503,598
+            1529,563
+            1552,513
+            1551,480
+            1534,439
+            1537,390
+            1507,348
+            1482,310
+            1502,252
+            1524,186
+            1513,129
+            1479,104
+            1398,86
+            1330,87
+            1290,109
+            1270,160
+            1252,216
+            1225,277
+            1195,325
+            1170,385
+            1170,446
           "
         />
 
@@ -327,46 +335,6 @@
             1073,748
             1149,700
             1220,651
-          "
-        />
-
-          <!-- Avant-poste des prédictions -->
-        <polygon
-          class="zone"
-          data-name="Avant-poste des prédictions"
-          fill="transparent"
-          stroke="none"
-          points="
-            1240,324
-            1290,324
-            1353,324
-            1413,323
-            1473,322
-            1504,319
-            1532,303
-            1548,279
-            1565,243
-            1569,203
-            1570,150
-            1565,95
-            1545,76
-            1514,60
-            1460,55
-            1381,55
-            1312,52
-            1266,51
-            1206,56
-            1142,59
-            1109,59
-            1061,68
-            1041,100
-            1033,134
-            1049,178
-            1093,216
-            1141,259
-            1173,303
-            1206,323
-            1240,326
           "
         />
 
@@ -419,16 +387,20 @@
         <div class="zone-static-label" data-zone="plaine"       style="left: 680px; top: 830px;">Plaine militante</div>
         <div class="zone-static-label" data-zone="rives"        style="left: 1280px; top: 400px;">Rives des podcasts</div>
         <div class="zone-static-label" data-zone="delta"        style="left: 1380px; top: 870px;">Delta des vidéos</div>
-        <div class="zone-static-label" data-zone="avant-poste"  style="left: 1350px; top: 60px;">Avant-poste des prédictions</div>
         <div class="zone-static-label" data-zone="ile"          style="left: 1820px; top: 170px;">Île des ressources</div>
       </div>
 
-      <!-- ============================================================
-           CONTENEUR DES SOURCES
-           Les cercles des sources sont injectés ici par map.js
-           à partir de data/ressources.json.
-           ============================================================ -->
+      <!-- Conteneur des sources (injectées par map.js) -->
       <div class="map-sources" id="mapSources"></div>
+
+      <!-- ============================================================
+           TITRE DE LA CARTE
+           Placé DANS le stage : suit le pan/zoom comme l'image de fond.
+           Position en pixels-image (repère 2048×1152).
+           ============================================================ -->
+      <div class="map-title">
+        <div class="map-title-text">Carte de la communauté, des médias et des actualités</div>
+      </div>
 
     </div>
   </div>
@@ -446,7 +418,7 @@
   <div class="hint">Molette : zoom · Glisser : déplacer</div>
 
   <!-- ============================================================
-       SCRIPTS : pan/zoom maison, pas de bibliothèque externe
+       SCRIPTS : navigation + pan/zoom maison + chargement des sources
        ============================================================ -->
   <script src="assets/js/nav.js"></script>
   <script src="assets/js/map.js"></script>

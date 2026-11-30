@@ -54,7 +54,7 @@
 
     <!-- Hero -->
     <header class="res-hero">
-      <h1>Ressources, références et <span class="orange">liens utiles</span></h1>
+      <h1>Ressources et <span class="orange">liens utiles</span></h1>
       <p class="subtitle">Une base de connaissances sur l'IA et ses risques existentiels.</p>
     </header>
 
@@ -73,6 +73,14 @@
             </div>
             <div class="res-content">
               <a class="res-title" href="https://pauseia.fr/dangers/pour-les-individus" target="_blank" rel="noopener">Dangers pour les individus, la société et l'humanité (Pause IA)</a><span class="res-desc">Panorama des dangers allant de l'individuel à la société jusqu'à la perte de contrôle.</span>
+            </div>
+          </li>
+          <li class="res-entry">
+            <div class="res-flags">
+              <img class="res-flag" src="assets/images/flags/fr.svg" alt="FR" />
+            </div>
+            <div class="res-content">
+              <a class="res-title" href="https://app.notion.com/p/Comprendre-l-IA-et-ses-risques-existentiels-34d28fc94b7780739a4ffc204262495b?pvs=21" target="_blank" rel="noopener">Comprendre l'IA et ses risques existentiels (Pause IA)</a><span class="res-desc">Parcourez visuellement ce qu'est l'IA et ses risques existentiels. Explications simplifiées, illustrées par des analogies.</span>
             </div>
           </li>
         </ul>
@@ -150,10 +158,10 @@
           </li>
           <li class="res-entry">
             <div class="res-flags">
-              <img class="res-flag" src="assets/images/flags/gb.svg" alt="EN" />
+              <img class="res-flag" src="assets/images/flags/fr.svg" alt="FR" />
             </div>
             <div class="res-content">
-              <a class="res-title" href="https://internationalaisafetyreport.org/" target="_blank" rel="noopener">International AI Safety Report 2026</a><span class="res-desc">État des lieux mondial de référence des capacités et des risques.</span>
+              <a class="res-title" href="https://internationalaisafetyreport.org/sites/default/files/2026-02/rapport-international-sur-la-securite-de-l-ia-2026.pdf" target="_blank" rel="noopener">Rapport International sur la Sécurité de l'IA 2026</a><span class="res-desc">État des lieux mondial de référence des capacités et des risques.</span>
             </div>
           </li>
         </ul>
@@ -176,6 +184,30 @@
             </div>
             <div class="res-content">
               <a class="res-title" href="https://intelligence.org/briefing/" target="_blank" rel="noopener">Briefing on Extinction Threats (MIRI)</a><span class="res-desc">Synthèse des risques existentiels et pourquoi ils sont probables.</span>
+            </div>
+          </li>
+          <li class="res-entry">
+            <div class="res-flags">
+              <img class="res-flag" src="assets/images/flags/gb.svg" alt="EN" />
+            </div>
+            <div class="res-content">
+              <a class="res-title" href="https://intelligence.org/the-problem/" target="_blank" rel="noopener">The Problem (MIRI)</a><span class="res-desc">Description complète du problème de l'alignement.</span>
+            </div>
+          </li>
+          <li class="res-entry">
+            <div class="res-flags">
+              <img class="res-flag" src="assets/images/flags/gb.svg" alt="EN" />
+            </div>
+            <div class="res-content">
+              <a class="res-title" href="https://intelligence.org/2025/05/01/ai-governance-to-avoid-extinction-the-strategic-landscape-and-actionable-research-questions/" target="_blank" rel="noopener">AI Governance to Avoid Extinction (MIRI)</a><span class="res-desc">Propositions concrètes de gouvernance et scénario de moratoire mondial.</span>
+            </div>
+          </li>
+          <li class="res-entry">
+            <div class="res-flags">
+              <img class="res-flag" src="assets/images/flags/gb.svg" alt="EN" />
+            </div>
+            <div class="res-content">
+              <a class="res-title" href="https://www.lesswrong.com/posts/uMQ3cqWDPHhjtiesc/agi-ruin-a-list-of-lethalities" target="_blank" rel="noopener">AGI Ruin: A List of Lethalities (Eliezer Yudkowsky)</a><span class="res-desc">Liste détaillée des raisons pour lesquelles l'alignement est extrêmement difficile avec les approches actuelles.</span><span class="res-date">(juin 2022)</span>
             </div>
           </li>
           <li class="res-entry">
@@ -269,7 +301,7 @@
 
   <!-- ============================================================
        SCRIPT PARALLAX
-       Fait défiler le fond à 30% de la vitesse de scroll réelle.
+       Fait défiler le fond à vitesse réduite pendant le scroll.
        Désactivé sur mobile (largeur < 900px).
        ============================================================ -->
   <script>
@@ -284,9 +316,6 @@
       let ticking = false;
 
       function updateParallax() {
-        // Décale le fond vers le HAUT à 15% de la vitesse de scroll.
-        // Plus le coefficient est petit, plus le logo monte lentement
-        // (effet de profondeur plus marqué).
         bg.style.transform = `translateY(${-lastScroll * 0.15}px)`;
         ticking = false;
       }

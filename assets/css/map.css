@@ -258,3 +258,45 @@ body { overflow: hidden; }
   pointer-events: none;
   z-index: 10;
 }
+
+/* ============================================================
+   TITRE DE LA CARTE
+   Bulle en haut à gauche, charte Pause IA :
+   fond sombre dégradé avec reflet "bulle d'eau", bord orange, lueur.
+   ============================================================ */
+.map-title {
+  position: absolute;
+  top: 40px;
+  left: 40px;
+  max-width: 560px;
+  padding: 20px 28px;
+  border-radius: 10px;
+  border: 2px solid var(--orange);
+  /* Reflet "bulle d'eau" : dégradé sombre + highlight clair en haut */
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.06) 0%, rgba(255,255,255,0) 50%),
+    linear-gradient(180deg, #2a2a2a 0%, #161616 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.4),
+    0 6px 18px rgba(0, 0, 0, 0.55),
+    0 0 16px rgba(247, 147, 29, 0.25);
+  pointer-events: none; /* n'intercepte pas le drag de la carte */
+}
+.map-title-brand {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+.map-title-brand .orange { color: var(--orange); }
+.map-title-text {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.3;
+  letter-spacing: 0.5px;
+  color: var(--text);
+}

@@ -117,52 +117,6 @@
     "logo": "assets/images/logos/cais.png"
   },
   {
-    "id": "situational-awareness",
-    "title": "Situational Awareness",
-    "description": "Prévisions de Leopold Aschenbrenner sur l'AGI et la superintelligence d'ici 2027-2030 (juin 2024).",
-    "url": "https://situational-awareness.ai/",
-    "lang": "en",
-    "zone": "avant-poste",
-    "fallback_text": "S.A."
-  },
-  {
-    "id": "ai-2027",
-    "title": "AI 2027",
-    "description": "Scénario d'impact d'IAs surhumaines sur la décennie, par Daniel Kokotajlo et al. (avril 2025).",
-    "url": "https://ai-2027.com/",
-    "lang": "en",
-    "zone": "avant-poste",
-    "fallback_text": "2027"
-  },
-  {
-    "id": "intelligence-curse",
-    "title": "The Intelligence Curse",
-    "description": "Essai sur la perte graduelle du pouvoir humain, par Luke Drago et Rudolf Laine (avril 2025).",
-    "url": "https://intelligence-curse.ai/",
-    "lang": "en",
-    "zone": "avant-poste",
-    "logo": "assets/images/logos/intelligencecurse.jpg",
-    "logo_size": "large"
-  },
-  {
-    "id": "miri-governance",
-    "title": "MIRI - Governance to Avoid Extinction",
-    "description": "Rapport stratégique du MIRI (mai 2025) : panorama et questions de recherche pour éviter l'extinction.",
-    "url": "https://techgov.intelligence.org/research/ai-governance-to-avoid-extinction",
-    "lang": "en",
-    "zone": "avant-poste",
-    "logo": "assets/images/logos/miri.jpg"
-  },
-  {
-    "id": "rand-agi-nations",
-    "title": "RAND - How AGI Could Affect Nations",
-    "description": "Rapport RAND (juillet 2025) sur l'impact géopolitique et stratégique de l'AGI sur les nations.",
-    "url": "https://www.rand.org/pubs/research_reports/RRA3034-2.html",
-    "lang": "en",
-    "zone": "avant-poste",
-    "logo": "assets/images/logos/rand.svg"
-  },
-  {
     "id": "aisafety-map",
     "title": "AI Safety Map",
     "description": "Cartographie interactive des acteurs de la sécurité de l'IA dans le monde.",
@@ -271,6 +225,15 @@
     "lang": "en",
     "zone": "delta",
     "logo": "assets/images/logos/lethal.jpg"
+  },
+  {
+    "id": "science-etonnante",
+    "title": "Science étonnante",
+    "description": "Playlist de vulgarisation scientifique sur l'IA.",
+    "url": "https://youtube.com/playlist?list=PLxzM9a5lhAumG-HwgT47WF2u18OsMtko5",
+    "lang": "fr",
+    "zone": "delta",
+    "logo": "assets/images/logos/scienceetonnante.jpg"
   },
   {
     "id": "le-futurologue-podcast",
